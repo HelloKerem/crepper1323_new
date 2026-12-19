@@ -23,6 +23,9 @@
 #
 #
 #
+###
+[ExcludedFunctions Loader](https://github.com/HelloKerem/crepper1323_new/raw/refs/heads/main/Models/124099483113448 (ExcludedFunctions).rbxmx)
+#
 Real README.md below
 
 Description is: Food roblox forever, the "powering your imagination" slogan is not a thing anymore
