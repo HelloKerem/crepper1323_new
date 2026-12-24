@@ -25,7 +25,7 @@
 #
 ###
 # Models that lost its meaning (they/it used pose method to distribute it on roblox but that has been patched now):
-[ExcludedFunctions Loader](https://raw.githubusercontent.com/HelloKerem/crepper1323_new/refs/heads/main/Models/124099483113448%20(ExcludedFunctions).rbxmx)
+[ExcludedFunctions Loader](https://raw.githubusercontent.com/HelloKerem/crepper1323_new/refs/heads/main/Models/124099483113448%20(ExcludedFunctions).rbxm)
 #
 #
 #
