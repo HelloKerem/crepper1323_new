@@ -8,6 +8,8 @@
 ###
 [Load](https://github.com/HelloKerem/crepper1323_new/raw/refs/heads/main/Models/76482290030650.rbxm)
 ###
+[CRT Technologies FW12321LH Fixtures](https://github.com/HelloKerem/crepper1323_new/raw/refs/heads/main/Models/14564718409.rbxm)
+###
 #
 #
 #
